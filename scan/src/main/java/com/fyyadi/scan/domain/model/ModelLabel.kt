@@ -7,11 +7,11 @@ data class PlantLabel(
 
 object PlantLabels {
     val LABELS = listOf(
-        "Daun Basil",
         "Daun Belimbing Wuluh",
         "Daun Jambu Biji",
         "Daun Jeruk Nipis",
         "Daun Kelor",
+        "Daun Kemangi",
         "Daun Kunyit",
         "Daun Mint",
         "Daun Pepaya",

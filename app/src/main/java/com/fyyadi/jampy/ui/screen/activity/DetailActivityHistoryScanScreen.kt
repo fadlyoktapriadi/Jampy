@@ -177,7 +177,7 @@ fun TitleContentHistoryScan(plant: Plant?, accuracy: String, modifier: Modifier 
                 color = PrimaryGreen
             )
             Text(
-                text = stringResource(com.fyyadi.jampy.R.string.accuracy_result, accuracy),
+                text = "Akurasi: $accuracy%",
                 fontSize = 16.sp,
                 fontFamily = RethinkSans,
                 fontWeight = FontWeight.ExtraBold,

@@ -53,11 +53,10 @@ object ScanNavigation {
             val args = backStackEntry.toRoute<ScanRoutes.ResultScanScreen>()
             val plantResult = args.plantLabels.split("|").mapNotNull { item ->
                 val parts = item.split(",")
-                if (parts.size == 3) {
+                if (parts.size == 2) {
                     PlantLabel(
                         name = parts[0],
-                        displayName = parts[1],
-                        confidence = parts[2].toFloatOrNull() ?: 0f
+                        confidence = parts[1].toFloatOrNull() ?: 0f
                     )
                 } else null
             }

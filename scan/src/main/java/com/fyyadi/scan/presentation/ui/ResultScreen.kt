@@ -78,11 +78,11 @@ fun ResultScanScreen(
     var lowConfidence by remember { mutableStateOf(false) }
 
     LaunchedEffect(Unit) {
-        viewModel.getDetailResultClassify(plantResult.displayName)
+        viewModel.getDetailResultClassify(plantResult.name)
     }
 
-    LaunchedEffect(plantResult.displayName) {
-        plantResult.displayName.let { viewModel.getDetailResultClassify(it) }
+    LaunchedEffect(plantResult.name) {
+        plantResult.name.let { viewModel.getDetailResultClassify(it) }
     }
 
     if (lowConfidence) {
@@ -238,7 +238,7 @@ fun TitleContent(plant: Plant?, accuracy: Float, modifier: Modifier = Modifier) 
             )
             val accuracyPercent = (accuracy * 100).toInt()
             Text(
-                text = stringResource(R.string.accuracy_result, accuracyPercent),
+                text = "Akurasi: $accuracyPercent%",
                 fontSize = 16.sp,
                 fontFamily = RethinkSans,
                 fontWeight = FontWeight.ExtraBold,
