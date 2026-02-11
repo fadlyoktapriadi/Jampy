@@ -23,5 +23,4 @@
     <string name="result_search_not_found">Tidak ada hasil untuk $1%s</string>
     <string name="retry">Coba lagi</string>
     <string name="home_card_description">Cukup satu foto, untuk kenali tanaman herbal dan resepnya</string>
-    <string name="accuracy_result">Akurasi: $1%s</string>
 </resources>
