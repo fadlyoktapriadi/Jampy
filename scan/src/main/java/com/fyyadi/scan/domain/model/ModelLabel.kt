@@ -2,7 +2,6 @@ package com.fyyadi.scan.domain.model
 
 data class PlantLabel(
     val name: String,
-    val displayName: String,
     val confidence: Float
 )
 
