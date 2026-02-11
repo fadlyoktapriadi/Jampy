@@ -119,10 +119,7 @@ fun HomeScreen(
                 is ResultState.Success -> {
                     val userProfile = (profileUserState as ResultState.Success<UserProfile?>).data
                     Text(
-                        text = stringResource(
-                            R.string.welcome_home_page_name,
-                            userProfile?.userFullName ?: ""
-                        ),
+                        text = "Hai, ${userProfile?.userFullName}",
                         fontSize = 24.sp,
                         fontFamily = RethinkSans,
                         fontWeight = FontWeight.Bold,

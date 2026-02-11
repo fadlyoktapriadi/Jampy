@@ -179,7 +179,7 @@ fun ProfileScreen(
                                 textAlign = TextAlign.Center
                             )
                             Spacer(modifier = Modifier.height(12.dp))
-                            if (profile?.role != "User") {
+                            if (profile?.role != "Pengguna") {
                                 Button(
                                     onClick = {
                                         onUsersManagementNavigate()
